@@ -24,7 +24,12 @@ export async function run() {
   class Foo extends Model {}
 
   Foo.init({
-    name: DataTypes.TEXT,
+    name: {
+      type: DataTypes.UUID,
+      validate: {
+        isUUID: 'all',
+      }
+    },
   }, {
     sequelize,
     modelName: 'Foo',

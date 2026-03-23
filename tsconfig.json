@@ -1,8 +1,6 @@
 {
-  "include": [
-    "src/*",
-    "dev/*"
-  ],
+  "include": ["src/*", "dev/*"],
+  "exclude": ["node_modules"],
   "compilerOptions": {
     "target": "es2021",
     "module": "nodenext",
